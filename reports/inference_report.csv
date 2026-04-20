@@ -1,0 +1,153 @@
+prompt,response
+"Расскажи кратко, чем известен Алан Тьюринг.","Алан Тьюинг (Alan Turing) был одним из величайших архитекторов инженерного вида и программного обеспечения в истории. Вот некоторые известные его детали:
+
+1. Взаимосвязанные философские идеи:
+- Проблемы познания
+- Геоморфизм (упрощение)
+- Механизм восприятия
+- Интеллектуальное понимание
+- Иметиография
+- Обобщение
+- Философия машинного обучения
+
+2. Постоянные учения:
+- Интеллектуальные модели для описания мира
+- Алгоритмы для вычисления
+- Методы для анализа и извлечения из данных
+
+3. Вдохновление:
+- Образование в Школе Энглозии
+- Четырехлетний кампания в Лондоне
+- Манифактура ""The Enigma of Red"" и ""The Enigma of Death""
+
+4. Стремы в развитии:
+- Интеллектуальные системы для обработки данных
+- Модели для описания и извлечения из данных
+- Руководство и учение для компьютерных ассистентов
+
+5. Понимание сложных вопросов:
+- Основы квантовой механики
+- Давление сокращений научных мыслей
+- Развитие компьютерной инженерии
+
+6. Экспертия:
+- Исследование и анализ искусственного интеллекта
+- Геоморфизм и архитектура машинного обучения
+- Иметиография и геометрия алгоритмов
+
+7. Гетерум: 
+- Модель для описания и извлечения из данных
+- Противоположность квантовой механике
+- Геоморфизм и архитектура машинного обучения
+
+8. Моделирование:
+- ""The Enigma of Red"" и ""The Enigma of Death""  
+- ""The Universal Turing Test""
+
+9. Эффективное применение:
+- Основы алгоритмизации и оптимизации компьютерных систем
+- Исследование интеллектуальных систем для автоматизации задач
+
+10. Сохранение:
+- Манифактура алгоритмов для обучения и вычислений
+- Сбор и анализ данных для обработки и анализа данных
+
+Тьюинг стал одним из самых влиятельных фигур в инженерной и научной среде в конце 19 века и начале 20 века. His work contributed significantly to the development of computer science, artificial intelligence, and the understanding of human cognition."
+What is the capital of Australia and which ocean borders it?,"The capital of Australia is Canberra. Australia is bordered by the Indian Ocean to the east, the Pacific Ocean to the southeast, the Southern Ocean to the south, and the Exclusive Economic Zone (EEZ) to the west."
+Сколько будет 17 * 24? Покажи рассуждение.,17 * 24 = 376.
+"Translate to English: 'Привет, как дела? Сегодня отличная погода.'","The translation of the given Russian phrase to English is:
+""Hello, how are things? Today it's a good day."""
+Write a Python function `is_prime(n: int) -> bool` that returns True for primes.,"```python
+from math import sqrt
+
+def is_prime(n: int) -> bool:
+    """"""
+    Determine whether a given integer n is a prime number.
+
+    A prime number is a natural number greater than 1 that is not a product of two smaller natural numbers.
+
+    Examples:
+    >>> is_prime(6)
+    False
+    >>> is_prime(101)
+    True
+    >>> is_prime(11)
+    True
+    >>> is_prime(13)
+    True
+    >>> is_prime(18)
+    False
+    >>> is_prime(19)
+    True
+    >>> is_prime(0)
+    False
+    >>> is_prime(1)
+    False
+    >>> is_prime(2)
+    True
+    >>> is_prime(3)
+    True
+    >>> is_prime(4)
+    False
+    >>> is_prime(5)
+    True
+    >>> is_prime(6)
+    False
+    >>> is_prime(7)
+    True
+    >>> is_prime(8)
+    False
+    >>> is_prime(9)
+    False
+    >>> is_prime(10)
+    False
+    """"""
+    if n <= 1:
+        return False
+    if n == 2:
+        return True
+    if n % 2 == 0:
+        return False
+
+    for i in range(3, int(sqrt(n)) + 1, 2):
+        if n % i == 0:
+            return False
+
+    return True
+```"
+Дай определение термина 'киберфизическая система' в трёх предложениях.,"Киберфизическая система — это специфическая образовательная система, включающая в себя различные учебные и лабораторные процессы. Она помогает студентам приступать к работе с компьютерными системами и обеспечивает практические навыки в работе с программными кодом. Кисерфиллер, это технологический инструмент, который позволяет автоматизировать процесс производства и улучшает производительность производства. Кисерфиллер может выполнять функции по сбору и подготовке сырья для производства, а также обеспечивать его безопасность и хранение."
+List three pros and three cons of using SQLite for a small web app.,"SQLite is a lightweight and efficient database management system that provides a simple, easy-to-use interface for storing and retrieving data. SQLite is very suitable for small web applications because it is small and lightweight, and it supports simple CRUD operations. However, SQLite has some limitations and drawbacks as well. Here are the pros and cons of using SQLite for a small web app:
+
+Pros:
+1. Simple and easy to use: SQLite provides a simple and straightforward interface for managing data, making it easy for web developers to create their own applications.
+2. Large number of features: SQLite supports multiple programming languages, making it easy to integrate with other programming languages and frameworks.
+3. Small file size: SQLite stores data in memory, which can be more efficient than using a database management system like MySQL or PostgreSQL that requires disk space to store the data.
+
+Cons:
+1. Limited data types: SQLite can only store and retrieve simple data types like strings, integers, and booleans. It doesn't support complex data types like timestamps, XML, or nested data structures.
+2. Performance: SQLite is not optimized for large-scale data storage. It can only handle up to 1MB of data at a time, which can be limiting for applications that require high-performance data storage.
+3. Inefficient for complex data models: SQLite is not designed for complex data models like relational databases or NoSQL databases. It's optimized for simpler data storage models like files, text files, and XML documents. For applications that require more complex data models, you may need to use a different database management system or a cloud database service like Amazon RDS or MySQL Cloud."
+"Объясни простыми словами, что такое градиентный спуск.","Градиентный спуск - это процесс изменения скорости движения объекта по прямому пути в зависимости от времени или на отрезке времени. Основная идея состоит в том, что для определения скорости изменения векторного поля, нужно использовать векторное произведение двух векторов. В прямом движении объект движется по прямому пути, то есть векторное произведение векторов движущегося и привязываемого движущегося объекта равняется косинусу визуализируемого уголя между векторами: 1, 0 (в данном случае - это единичный вектор). Такой подход позволяет определить, что изменение скорости движения объекта происходит в зависимости от времени или от прямого пути, поскольку векторное произведение векторов движущегося и привязываемого движущегося объекта равняется 1, 0 (в данном случае - единичному вектору)."
+"Return a JSON object with keys 'name', 'role' and 'years' for a fictional engineer.","```json
+{
+  ""name"": ""Samantha"",
+  ""role"": ""Software Engineer"",
+  ""years"": 10
+}
+```"
+Сочини короткий хайку про осенний лист.,"Вот короткий хайка про осенний лист:
+
+""В холодном осеннем климате,
+Палилось палитры на даче,
+Солнечные лучи медленно затихли,
+С листьями разделись и расцветали.
+
+Колючие листья, что брожали,
+Чтобы не отходили на холодное лето,
+То что палитры пришли,
+И осенью в глинистом дожде.
+
+Солнечные лучи, улыбающиеся,
+Когда дикторы рушили,
+Она стала тихим сигналом,
+Вернуть теплые дни и веселье."""
